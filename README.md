@@ -1,6 +1,6 @@
 # abcc-example-stm32nucleo
 
-[![License: MIT](https://img.shields.io/github/license/hms-networks/abcc-example-stm32nucleo)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) <br>
 [![Board: NUCLEO-H753ZI](https://img.shields.io/badge/board-NUCLEO--H753ZI-03234B?logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/evaluation-tools/nucleo-h753zi.html)
 [![IDE: STM32CubeIDE](https://img.shields.io/badge/IDE-STM32CubeIDE-03234B?logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/development-tools/stm32cubeide.html)
 
