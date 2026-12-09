@@ -1,4 +1,9 @@
 # abcc-example-stm32nucleo
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) <br>
+[![Board: NUCLEO-H753ZI](https://img.shields.io/badge/board-NUCLEO--H753ZI-03234B?logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/evaluation-tools/nucleo-h753zi.html)
+[![IDE: STM32CubeIDE](https://img.shields.io/badge/IDE-STM32CubeIDE-03234B?logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/development-tools/stm32cubeide.html)
+
 This is a stand-alone example application using the Anybus CompactCom Driver API ([abcc-api](https://github.com/hms-networks/abcc-driver-api)) ported for the [Anybus CompactCom Adapter Board - Module to STM32 Nucleo™](https://www.hms-networks.com/p/024620-b-anybus-compactcom-adapter-board-module-to-stm32-nucleo) evaluation platform.
 ### Purpose
 To enable easy evaluation and inspiration to [Anybus CompactCom](https://www.hms-networks.com/embedded-network-interfaces) prospects.
